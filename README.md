@@ -1,93 +1,64 @@
-# Focus Consulting Handbook
+# Focus Handbook
 
-Your guide to policies, benefits, and how we work together to deliver impactful digital services.
+The company handbook for Focus Consulting, published at
+<https://focusconsulting.github.io/focus-handbook/>.
 
----
+It's built with [Docusaurus](https://docusaurus.io/), the same tool behind the
+[Engineering handbook](https://focusconsulting.github.io/core-eng-handbook/).
+Every page is a Markdown file in `pages/`.
 
-## Getting Started
+## Fixing or updating a page
 
-- [Welcome to Focus](pages/welcome.md) — Our mission, leadership team, and what makes Focus different.
-- [Our Work](pages/our-work.md) — Active and past client projects across government modernization, healthcare, benefits, and more.
+The published site has no edit links. Handbook maintainers make changes here in the repo.
 
-## Onboarding
+1. Open the page's Markdown file under `pages/` on GitHub and click the pencil icon.
+2. Make your change.
+3. Choose **Create a new branch and start a pull request**, then ask someone to review it.
 
-- [Onboarding Overview](pages/onboarding/index.md) — How onboarding works at Focus: company, practice, and contract onboarding, and what your first 90 days look like.
-  - [Company Onboarding](pages/onboarding/company.md) — Cohort week, your first day and week, and where to find people, tools, and answers.
-  - [Practice Onboarding](pages/onboarding/practice.md) — Getting oriented in Engineering, Design, or Delivery.
-  - [Contract Onboarding](pages/onboarding/contract.md) — Getting set up on your client engagement, including Nava subcontracts and JV work.
-  - [New Hire Checklist](pages/onboarding/checklist.md) — Who does what, from the week before you start through day 90.
-  - [Onboarding Buddies](pages/onboarding/buddies.md) — What a buddy does, the check-in cadence, and do's and don'ts.
+When the pull request merges into `main`, the site rebuilds and goes live in a couple of minutes.
 
-## How We Work
+## Adding a page
 
-- [Communication & Availability](pages/how-we-work.md) — Communication norms, availability expectations, meetings, and our delivery approach.
-- [Management & Mentorship](pages/management.md) — How managers and leads support growth and accountability.
-- [Practices](pages/practices.md) — Engineering, Delivery, and Design — how our three practice areas are structured.
+1. Create a `.md` file in the right folder under `pages/`. Start it with a `# Title` line.
+2. Add the page to `sidebars.js`. Its id is the file path under `pages/` without `.md`
+   (for example `pages/onboarding/buddies.md` is `onboarding/buddies`, and a folder's
+   `index.md` is `folder/index`).
 
-## Employment
+Search picks up new pages automatically.
 
-- [Categories & Policies](pages/employment.md) — Employment classifications, at-will policy, and verification requirements.
-- [Work Schedule & Overtime](pages/work-schedule.md) — Standard hours, extended work expectations, and overtime policy.
-- [Performance & Expectations](pages/performance.md) — How we evaluate performance and what good looks like.
-- [Compensation & Growth](pages/compensation.md) — Bonus policy, raises, promotions, and career development.
-- [W2 Policy](pages/w2-policy.md) — Policies specific to W2 employees.
+## Formatting that works well here
 
-## Benefits & Time Off
+- **The italic line under the title** becomes the page summary. Keep it to one sentence.
+- **Callouts** for anything people mustn't miss:
 
-- [Benefits](pages/benefits.md) — Health, dental, vision, 401(k), FSA, life insurance, and professional development.
-- [Time Off & Leave](pages/time-off.md) — PTO, sick leave, holidays, FMLA, and other leave policies.
-- [Bereavement Leave](pages/bereavement.md) — Paid leave for loss of family, extended family, pregnancy loss, and pets.
+  ```md
+  :::warning[Pre-approval required]
+  Book nothing until your manager approves the trip.
+  :::
+  ```
 
-## Workplace Policies
+  Use `note`, `info`, `tip`, `warning`, or `caution`.
+- **Link to other pages by file path**, such as `[Time off](time-off.md)`. The build fails on
+  broken links, so a typo gets caught before it ships.
 
-- [Conduct & Ethics](pages/workplace.md) — Professional conduct, ethics, harassment prevention, and safety.
-- [Technology & Remote Work](pages/technology.md) — Equipment, software, security, and remote work expectations.
-- [Travel Policy](pages/travel.md) — Pre-approval, GSA rates, per diem, and expense reimbursement.
+## Running it locally
 
-## Contractors
+Needs Node 20 or newer.
 
-- [Contractor Policies](pages/contractors.md) — Billing, invoicing, external work, and contractor-specific expectations.
+```bash
+npm install
+npm start
+```
 
-## Delivery Operations
+The site opens at <http://localhost:3000/focus-handbook/> and reloads as you edit.
+Run `npm run build` to check for broken links before opening a pull request.
 
-- [Delivery Operations Overview](pages/delivery-operations/index.md) — How Focus manages active client engagements, subcontract programs, and program reviews.
-  - [On-Program Escalations](pages/delivery-operations/subcontract-ops/on-program-escalations.md) — How to identify, route, and resolve delivery concerns on a Nava subcontract.
-  - [Staffing Transitions & KP Notifications](pages/delivery-operations/subcontract-ops/staffing-transitions.md) — Notification windows and process steps when a team member transitions off a program.
-  - [LCAT Management & Backfill Alignment](pages/delivery-operations/subcontract-ops/lcat-management.md) — Managing labor category alignment and backfill.
-  - [Job Aids for People Managers & Contract Leads](pages/delivery-operations/job-aids/index.md) — Practical tools for managing people and delivery situations across Focus contracts.
-    - [Job Aid 01: Coaching vs. Performance vs. Systemic Issues](pages/delivery-operations/job-aids/coaching-performance-systemic-issues.md) — Diagnose concerns and choose the appropriate response.
-    - [Job Aid 02: Giving Effective Feedback](pages/delivery-operations/job-aids/giving-effective-feedback.md) — Give clear feedback and agree on practical next steps.
-    - [Job Aid 03: Conducting Exit Interviews](pages/delivery-operations/job-aids/exit-interviews.md) — Run a structured exit interview and turn feedback into practical improvements.
+## Layout
 
-## Business Operations
-
-- [Invoicing & Timekeeping](pages/invoicing.md) — DCAA-compliant timekeeping standards, biz ops checklists, and invoice review.
-
-## IT Operations
-
-- [IT Operations Overview](pages/it-operations/index.md) — Standards and policies for the tools and systems Focus staff use to deliver work.
-  - [AI Policy (Company)](pages/it-operations/ai-policy/index.md) — Company-wide policy for using, deploying, and managing AI tools and agents, including approved tooling and the new-tool approval process.
-    - [AI Policy Addendum Template](pages/it-operations/ai-policy/addendum-template.md) — Reusable template for tightening the company policy on a specific engagement.
-    - [Addendum: NJ UI](pages/it-operations/ai-policy/nj-ui.md) — Project-specific AI policy for the NJ UI engagement.
-    - [Addendum: MN Paid Leave](pages/it-operations/ai-policy/mn-paid-leave.md) — Project-specific AI policy for the MN Paid Leave engagement.
-
-## State & Local Policies
-
-- [Arizona](pages/states/arizona.md)
-- [California](pages/states/california.md)
-- [District of Columbia](pages/states/dc.md)
-- [Delaware](pages/states/delaware.md)
-- [Florida](pages/states/florida.md)
-- [Maryland](pages/states/maryland.md)
-- [New Jersey](pages/states/new-jersey.md)
-- [New York](pages/states/new-york.md)
-- [Vermont](pages/states/vermont.md)
-- [Virginia](pages/states/virginia.md)
-
----
-
-- [Acknowledgment](pages/acknowledgment.md)
-
----
-
-© Focus Consulting LLC · 1015 15th St NW, Suite 600, Washington, DC 20005
+| Path | What's there |
+| --- | --- |
+| `pages/` | Every handbook page, in folders that match the URLs |
+| `sidebars.js` | The two sidebars: company handbook and delivery practices |
+| `src/pages/index.js` | The homepage |
+| `src/css/custom.css` | Focus colors, type, and page styling |
+| `docusaurus.config.js` | Site settings, navbar, footer, search |

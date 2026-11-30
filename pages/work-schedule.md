@@ -8,7 +8,9 @@ Focus works a 40-hour week.
 
 We recognize that government contracting occasionally requires flexibility beyond standard hours. These periods of extended hours are the exception, not the rule.
 
-> **Consistent overtime usually means understaffing or scope creep:** If any team member finds themselves consistently working over 40 hours per week, address the underlying cause: resource constraints, scope creep, unrealistic timelines, or process inefficiencies. Raise these issues through retrospectives, program health checks, and escalation to Focus leadership.
+:::note[Consistent overtime usually means understaffing or scope creep]
+If any team member finds themselves consistently working over 40 hours per week, address the underlying cause: resource constraints, scope creep, unrealistic timelines, or process inefficiencies. Raise these issues through retrospectives, program health checks, and escalation to Focus leadership.
+:::
 
 ## Standard Work Week
 
@@ -91,13 +93,23 @@ Comp time exists to offset periods of unusually large amounts of work and sustai
 
 ## Time Tracking & Documentation
 
-### All Employees
+### Where to log your time
 
-- **Daily time tracking:** Accurately track all time worked using the company's designated time tracking system
-- **Project code assignment:** Allocate time to appropriate client contracts and internal project codes
-- **Accuracy requirement:** Time entries must be completed within 24 hours of work performed
+| Work | Where to log it |
+| --- | --- |
+| **Projects where Focus is the prime contractor** | Rippling, daily or weekly |
+| **Subcontracted projects** | The prime contractor's time system. These hours don't need to go into Rippling. |
+| **Non-billable work** (W-2 employees) | Rippling, with a description of the work in the notes field |
+| **PTO and sick leave** | Request it in Rippling (see [Time Off & Leave](time-off.md)) |
 
-See [Focus Time Tracking Policies](technology.md) for full guidance on the time tracking system.
+Your PTO, sick leave, non-billable work, and billable project work should add up to **at least 40 hours a week**.
+
+### Overtime for W-2 salaried employees
+
+You may be asked to work overtime for urgent business needs, but only when the client specifically requests and approves it. When that happens, you can either:
+
+1. Take the same amount of time off later in the same workweek, or
+2. Request comp time (see [Comp Time](#compensatory-time-comp-time) above).
 
 ### Government Contract Compliance
 
@@ -141,18 +153,23 @@ During government-declared emergencies or critical system failures, standard app
 - Balance client needs with personal well-being using professional judgment
 - Adhere to all aspects of this policy
 
-> **Time Reporting Violations:** Inaccurate time reporting may result in disciplinary action up to and including termination. Managers who consistently fail to properly manage work hour approvals may also face corrective action.
+:::warning[Time Reporting Violations]
+Inaccurate time reporting may result in disciplinary action up to and including termination. Managers who consistently fail to properly manage work hour approvals may also face corrective action.
+:::
 
 ## Independent Contractors & 1099 Consultants
 
 Contractors work according to deliverable-based or hourly parameters defined in their Statement of Work (SOW). For hourly engagements, typical weekly commitments range from 20–40 hours as specified in the contract. Contractors maintain scheduling autonomy while remaining reasonably available during core collaboration hours for client meetings and team coordination.
 
-> **No Expectation of Uncompensated Overtime:** Unlike W-2 exempt employees, contractors are never expected to work beyond their contracted scope without additional compensation. If project demands require additional hours, a formal SOW amendment or change order is required. Contractors have full discretion to accept or decline requests for additional work.
+:::warning[No Expectation of Uncompensated Overtime]
+Unlike W-2 exempt employees, contractors are never expected to work beyond their contracted scope without additional compensation. If project demands require additional hours, a formal SOW amendment or change order is required. Contractors have full discretion to accept or decline requests for additional work.
+:::
 
 ### Scope Management for Contractors
 
 - All hours worked must be compensated according to the consulting agreement terms
-- Extended work periods (proposals, go-live events) require advance negotiation and may warrant premium compensation
+- Extended work periods (proposals, go-live events) require advance negotiation
+- You may be asked to work overtime for urgent business needs, but only when the client specifically requests and approves it. Contractors aren't eligible for overtime pay rates, so approved overtime hours are paid at your standard hourly rate under your contract with Focus.
 - Immediately notify your Focus project manager if workload consistently exceeds contracted parameters
 - Consistent overages signal scope creep requiring SOW clarification or amendment
 

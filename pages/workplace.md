@@ -39,7 +39,9 @@ Sexual harassment includes unwelcome sexual advances, requests for sexual favors
 - Submission or rejection affects employment decisions
 - The conduct creates a hostile, intimidating, or offensive work environment
 
-> **Reporting:** If you experience or witness harassment or discrimination, report it immediately to your manager or People Operations. Focus investigates all allegations promptly and prohibits any form of retaliation against individuals who report concerns in good faith.
+:::note[Reporting]
+If you experience or witness harassment or discrimination, report it immediately to your manager or People Operations. Focus investigates all allegations promptly and prohibits any form of retaliation against individuals who report concerns in good faith.
+:::
 
 ## Workplace Violence Prevention
 

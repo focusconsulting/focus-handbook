@@ -34,7 +34,9 @@ Unexpected unavailability happens. When it does, notify your Focus people manage
 
 Regular business hours are typically 8 AM to 6 PM ET, though this may be adjusted based on your location or client.
 
-> **Productivity Impact Protocol:** If you anticipate or experience a productivity impact (illness, family matters, burnout, low motivation), proactively notify your manager. This is expected and helps us support you; waiting until the impact is visible in your work creates larger problems.
+:::note[Productivity Impact Protocol]
+If you anticipate or experience a productivity impact (illness, family matters, burnout, low motivation), proactively notify your manager. This is expected and helps us support you; waiting until the impact is visible in your work creates larger problems.
+:::
 
 ## Meeting Norms
 

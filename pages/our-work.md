@@ -39,7 +39,9 @@ PFML was a new legislatively mandated state project that kicked off in January 2
 
 Our staff led delivery of various critical product and engineering milestones including the payments workflow, Department of Revenue data processing, approval workflow integration, and core API and cloud architecture, requiring coordination across numerous department agencies and vendor teams.
 
-> **Impact:** Over $3 billion in leave benefits paid since 2021.
+:::note[Impact]
+Over $3 billion in leave benefits paid since 2021.
+:::
 
 ### Minnesota Paid Leave
 

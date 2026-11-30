@@ -1,159 +1,153 @@
-# Bonus Participation Guide
+# Bonuses at Focus
 
-_How to make the case for a bonus, what counts, and what doesn't._
+Bonuses reward contributions by employees who go beyond their core job responsibilities to support Focus' revenue goals, business growth objectives, and brand recognition.
 
-> **Draft (not final policy):** This page is under internal review and has not been approved for distribution. Do not share externally.
+Twice a year, employees who have been at Focus for three or more months and are meeting expectations for their core job responsibilities will email their manager a summary of their contributions in the four bonus categories below. Their manager will review their contributions and send a recommendation to the executive team for final approval. A manager will support an employee to balance their project priorities with their contribution goals for a cycle.
 
-## How the Bonus Process Works
+- **Demonstrates significant impact:** Speeds contract outcome, strengthens client relationship, improves experience for people served by the project, etc.
+- **Builds the Focus brand:** Public presentations, open-source contributions, etc.
+- **Wins new business:** Identify new contracts, contribute to bids, etc.
+- **Helps Focus scale:** Interviews, internal tools, personnel management, etc.
 
-Focus pays discretionary bonuses twice a year. Bonuses are not guaranteed and are not a percentage of salary that you receive by default for doing your job. They are compensation for demonstrated impact that goes beyond your baseline project contribution.
+## Bonus calculation
 
-**The process is self-serve.**
+Each category is weighted equally and rated at one of three levels:
 
-If you want to be considered for a bonus, you submit a written justification to your manager. Your manager reviews it, adds their perspective, and it goes to leadership for final determination. If you do not submit, you are not considered. There is no back-channel process where managers nominate people without their knowledge.
+- **Not this cycle:** No contribution in this category.
+- **Yes:** A clear, evidence-supported contribution beyond role, with an observable result.
+- **Strong Yes:** Changes outcomes at a larger scope (account or company), lasts beyond the cycle, or is adopted by others.
 
-This is intentional. It puts the responsibility on you to know what you contributed and to make the case. It also forces you to think about your work on company impact, not just project output.
+Your bonus is your base salary multiplied by ½ of the annual bonus cap (15%, but that will vary) multiplied by your score in each category. Consider the following example for an employee with an annual salary of $150,000:
 
-**Eligibility:**
+| Category | Rating | Percentage |
+| --- | --- | --- |
+| **Demonstrates significant impact** | Not in this cycle | 0% |
+| **Builds the Focus brand** | Yes | 12.5% |
+| **Wins new business** | Not in this cycle | 0% |
+| **Helps Focus scale** | Strong yes | 25% |
+| **Total** | | **37.5%** |
 
-- W-2 employees who have been at Focus for at least 4 months by the end of the performance period
-- Bonuses are discretionary; the pool size is determined by company revenue and profitability each cycle
+Example bonus = $150,000 x ½ x 15% x 37.5% = $4,200
 
-**Payout:** Bonuses are paid in January (year-end cycle) and in July (mid-year cycle). Submission windows are announced by practice leads approximately 3–4 weeks before payout.
+## Role-specific guidance
 
-**Size:** There is no cap as a percentage of salary. Bonuses are determined by the strength of your case and the size of the pool. Past recipients have received between $1,000 and $22,000+ in a single cycle. The full pool is announced at each all-hands after distribution so you know what was available and what went unclaimed.
+- **Contract Leads** can earn credit for any contribution in Grows New Business, including Business Development (BD) work that's part of the role. Contract Lead assignments can change from project to project, so credit follows actual contributions.
+- **People Managers** start at the Yes score in Helps Focus Scale for meeting their People Manager expectations. Manager assignments are meant to be ongoing, so credit comes from meeting the role's expectations in addition to individual contributions.
 
-## The Four Pillars
+## 1. Demonstrates Significant Impact
 
-Your submission should address any of the four areas below where you have a genuine case. You do not need to address all four. A strong case in one or two pillars is better than a thin case across all four.
+**Definition:** Your work produces a meaningful, observable change in outcomes for the client's mission, the people it serves, or the engagement, beyond your role and beyond the goals and metrics of the project's deliverables.
 
-### 1. Helps Focus Scale
+**Why it matters:** Mission-aligned outcomes are what we sell. Delivered impact becomes past performance, strong project ratings, re-compete wins, and expanded scope.
 
-Contributing to the internal infrastructure that makes Focus function and grow. This is the pillar most directly tied to additional roles (contract lead, manager of people, KP on contract); holding those roles gives you a structural leg up here. But non-role-holders can contribute here too.
+**Examples of what counts:**
 
-Examples:
+- Shipping something that measurably improves outcomes beyond what the contract asked for, such as reduced processing time, higher completion rates, or earlier launches.
+- Unblocking a stalled initiative or finding a better path the client adopts.
+- Changing how an agency works, for example by getting it to adopt user research or modern delivery practices.
+- Earning stakeholder trust that changes the relationship, such as being sought out for advice on adjacent work.
 
-- Onboarding buddy: actively supporting a new hire's integration beyond what is formally required
-- Interviewing: conducting or materially supporting hiring cycles, not just being available
-- Practice leadership: organizing practice meetings, developing internal toolkits, setting standards others follow
-- Internal process improvements: documented changes that save time or reduce friction for the whole team
+Opportunities you spot that can be pursued within current contract count here. See [Turning project insights into new work](#turning-project-insights-into-new-work) for opportunities beyond your project's scope.
 
-### 2. Project Delivery
+**What doesn't count:**
 
-Outcomes you drove on your project that exceeded what was expected for your level and role. The standard is “here is something that happened on this project because of my specific contribution,” not “I shipped my tickets.”
+- Doing assigned work well and on time, or a high volume of output without a clear differentiated result.
 
-Examples:
+**Scoring:**
 
-- A client stakeholder provided external recognition of your work (save the Slack message, email, or LinkedIn post; these are evidence)
-- A release, feature, or initiative was mentioned in a press release, client communication, or agency announcement
-- You identified a risk or problem before it became visible and resolved it in a way that saved the project materially
-- You stepped into a leadership vacuum (tech lead out, PM transition, new agency stakeholder) and kept delivery on track
+- **Yes:** A clearly identifiable result beyond role and contract expectations, supported by evidence such as a metric, stakeholder feedback, or a milestone. Your part in it was material.
+- **Strong Yes:** The impact changed the trajectory of the engagement or the client's mission. Examples: measurable outcomes for end users at scale, scope expansion tied to the work, or stakeholders who would recommend Focus for adjacent work.
 
-What does not count here: completing your assigned work on time, showing up to meetings, being a good colleague. That is your job.
+## 2. Builds the Focus Brand
 
-### 3. Builds Brand and Client Relationships
+**Definition:** You increase recognition of Focus as a leading digital services firm among people beyond our current agency buyers: buyers in other divisions of the same agency, prospective clients in other agencies, teaming partners, the government digital services community, and prospective hires.
 
-Contributing to Focus's external reputation and to the trust clients have in us. This pillar rewards work that makes Focus more visible and more trusted in the civic tech ecosystem.
+**Why it matters:** Recognition comes before trust. It shapes how evaluators read our proposals, who wants to team with us, and who applies to work here.
 
-Examples:
+**Examples of what counts:**
 
-- Speaking at a conference, meetup, or agency event representing Focus
-- Writing a blog post, case study, or article that is published or widely shared
-- Demoing Focus's work to a prospective client, agency stakeholder, or partner organization
-- Building a relationship with a senior agency stakeholder that led to expanded scope, a referral, or a new introduction
-- Contributing to a proposal or capture effort that resulted in a win
+- Conference talks, panels, and webinars.
+- Published blogs and case studies.
+- Open-source work: releasing Focus tools publicly, or contributing to open-source projects maintained by others, such as government or community projects.
+- Promoting Focus and its work on LinkedIn and in professional communities, such as sharing project outcomes, Focus content, or open roles.
+- Active community participation, such as meetups, working groups, and civic tech organizations, or awards for Focus work.
 
-### 4. Corporate Improvements
+:::warning[Client approval]
+Get approval before speaking or writing publicly about client projects.
+:::
 
-Contributing to Focus's organizational health, culture, and operational effectiveness. This pillar rewards the work that keeps the company functioning well as we grow.
+**Scoring:**
 
-Examples:
+- **Yes:** Delivered a public contribution that represents Focus well, or showed sustained, visible promotion of Focus across the cycle.
+- **Strong Yes:** The contribution had demonstrated reach or reuse. Examples: an invited talk, open-source work adopted by an agency or other teams, or inbound outreach, leads, or candidates who cite it.
 
-- Driving a process improvement that was adopted company-wide
-- Leading or significantly contributing to a change management effort (policy rollout, tool migration, practice restructure)
-- Org health contributions: identifying a cultural problem and doing something about it, not just flagging it
-- Documenting institutional knowledge that would otherwise live only in someone's head
+## 3. Grows New Business
 
-## What Counts as Impact
+**Definition:** You make substantive contributions to finding, shaping, or winning new work.
 
-Impact is something that would not have happened, or would have happened worse, without your specific contribution. Ask yourself:
+**Why it matters:** Spreading BD contributions beyond a small group lets us pursue more and better opportunities.
 
-- Would this outcome have occurred if I had just done my regular job?
-- Is there a specific moment, deliverable, or relationship I can point to?
-- Did someone outside my immediate team notice or benefit from this?
-- Can I show evidence: a message, a metric, a release, a referral?
+**Examples of what counts:**
 
-If the answer to most of those is yes, it probably counts.
+- Solution design and authoring proposal sections.
+- Orals preparation and delivery.
+- Prototypes or demos built for a bid.
+- Reusable BD assets, such as past-performance write-ups.
+- Initiating teaming relationships that lead to pursuits.
+- Opportunity insights: noticing a gap or a chance for greater impact in your work that could become a scope expansion or new contract, and bringing it to BD. See [Turning project insights into new work](#turning-project-insights-into-new-work).
+- Research that led to a well-reasoned no-bid.
 
-## What Doesn't Count
+**Scoring:**
 
-- Doing your job well. High-quality project delivery is what your salary compensates. It is not bonus-worthy on its own.
-- Attending internal meetings or participating in Slack channels.
-- Generic statements like “I was a positive presence on the team” without specific evidence.
-- Work that only your manager can see and that has no external trace or outcome.
-- Being available, responsive, or professional. These are baseline expectations, not differentiators.
+- **Yes:** Owned a substantive piece of a pursuit, such as a volume, the technical approach, or an orals role, and the capture lead confirms it made the bid more competitive, win or lose. Evidence can include review results on your proposal section, evaluator debrief strengths tied to your work, or a documented probability of win (pwin) increase at a gate review.
+- **Strong Yes:** The contribution was a material differentiator. Examples: evaluator-identified strengths tied to your work, leading a winning orals, identifying and contributing to an opportunity we won, or creating assets that improved multiple bids.
 
-This may feel strict, and the bar is intentional. Bonuses at Focus are for impact that grows the company or meaningfully advances a client's mission. That bar is reachable; many people clear it every cycle, but it requires doing things beyond the minimum.
+**Contract Leads:** Some BD work is part of the Contract Lead role. To recognize these added responsibilities, Contract Leads can earn credit for any contribution in this category, using the same evidence bar.
 
-## How to Write Your Submission
+**Timing:** Contributions are credited in the cycle they happen. A later award can be recognized as a Strong Yes in the following cycle.
 
-Submit your justification by email to your manager during the submission window. There is no form. There is no required length.
+## 4. Helps Focus Scale
 
-**Structure your submission like this:**
+**Definition:** You increase Focus's capacity to grow without a matching increase in fulltime leadership overhead.
 
-For each pillar where you have a case, write 2–5 sentences that:
+**Why it matters:** It frees leadership for strategic work and lets us grow efficiently without losing quality.
 
-1. Name the specific contribution
-2. Describe the outcome or evidence
-3. Explain why it mattered for Focus or for your client
+**Examples of what counts:**
 
-**Keep it specific.** “I helped with hiring” is weak. “I conducted four engineering interviews in Q3 and wrote detailed rubric feedback for each candidate; two of those candidates were hired and are now on CMS” is strong.
+- Interviewing.
+- Onboarding and mentoring colleagues.
+- Internal tools, templates, and playbooks.
+- Process improvements and documentation.
+- Building company capabilities, such as starting a new practice area, earning a credential Focus values, or running internal training.
 
-**Include evidence where you have it.** Paste a client email, a Slack message, a link to the article. Do not summarize evidence you could attach.
+**What doesn't count:**
 
-**Be honest about the magnitude.** If your contribution was modest, say so and describe it accurately. If it was significant, make that case clearly. Underselling is as common as overselling, and neither helps you.
+- Referrals, which have a [separate bonus process](compensation.md#referral-bonus).
 
-Total length: most strong submissions are 200–500 words. There is no word limit in either direction.
+**Scoring:**
 
-## Example Submissions
+- **Yes:** Sustained contribution beyond role, such as being a regular interviewer, an onboarding buddy, or a mentor, or building a resource others use.
+- **Strong Yes:** Created something that lastingly changes how Focus operates. Examples: a process or tool adopted beyond your own team with measurable time savings, mentoring someone into a larger role.
 
-### Example: Helps Focus Scale
+**People Manager scoring:**
 
-> During the June–December cycle I served as onboarding buddy for two new hires, [Name] and [Name]. Beyond the formal checklist, I ran three working sessions helping [Name] navigate the CMS access process and introduced [Name] to four engineering colleagues outside our immediate project team. Both are fully ramped. I also condensed the onboarding feedback into a 1-page doc that Meg is now using as a standard supplement to the existing checklist.
+- **Yes:** meeting the expectations of your People Manager tier.
+- **Strong Yes:** demonstrating the expectations of the next People Manager tier, or adding contributions from the list above.
 
-### Example: Builds Brand and Client Relationships
+## Turning project insights into new work
 
-> In October I presented our NJ UI accessibility remediation approach at the GovTech Design Summit. About 60 people attended. Three of them reached out afterward, including a program director at HHS who mentioned the presentation to Anne during the ACF kickoff. I have the original Zoom attendee message and the HHS follow-up email if useful.
+Opportunities to grow our work often start on your project. When you spot one, follow these steps:
 
-### Example: Project Delivery
+1. **Notice the opportunity.** Identify a gap or a chance for greater impact for the client.
+2. **Sort it with your project lead.** Decide where it belongs:
+   - **Within current scope:** pursue it on the project. This counts toward Demonstrates Significant Impact.
+   - **Complementary to the project but outside current scope:** it needs a contract change before any work begins. Continue to step 3.
+   - **Adjacent work:** a separate effort the client could buy. Continue to step 3.
+3. **Bring it to BD.** BD and leadership decide whether and how to pursue it, and check for conflicts of interest before any conversation with the client about new work. This counts toward Grows New Business: a Yes when BD acts on your insight, and a Strong Yes when it leads to work we win.
 
-> In September, our DOL integration test suite was failing sporadically in ways that were going to push our October go-live. I dug into it over a weekend, identified a timing issue in the third-party API wrapper, and submitted a fix that stabilized the suite. The October release went out on schedule. The client mentioned it in the sprint review; I saved that message. The fix is in the repo at [commit].
-
-## Timeline
-
-| Event | Approximate timing |
-| --- | --- |
-| Submission window opens | ~3 weeks before payout |
-| Manager review period | 1 week after submission deadline |
-| Leadership review and pool allocation | 1 week after manager review |
-| Payout | January (year-end) / July (mid-year) |
-| All-hands disclosure of pool and distribution | Within 2 weeks of payout |
-
-Exact dates are announced by practice leads each cycle. If you are unsure whether a submission window is open, ask your manager.
-
-## A Note on Equity and Self-Advocacy
-
-Not everyone is equally comfortable making the case for themselves. Research consistently shows that women, early-career employees, and people from underrepresented backgrounds are more likely to undersell their contributions or opt out of self-advocacy processes entirely. We know this. We are not pretending the process is neutral by design.
-
-What we ask:
-
-- Talk to your manager before the window closes. Show them a draft. Ask if your framing makes sense. That is what managers are for.
-- If you are not sure whether something counts, ask. The answer is almost always more useful than the guess.
-- If you contributed to something collectively, you can still claim your specific part. “I led the research portion of the case study” is a legitimate claim even if five people worked on the case study.
-- Screenshot client appreciation when you receive it. Build the habit now. Do not try to reconstruct evidence at submission time.
-
-Your manager's job includes helping you surface your own impact, not just evaluating it after the fact. If they are not doing that, tell them.
-
-## Questions
-
-Contact your manager or People Operations with any questions about the bonus process, what counts, or how to frame your submission.
+:::warning[Notes]
+- Don't start work outside current scope until the contract is changed.
+- Share the problem and the idea with the client, but don't draft requirements, statements of work, or cost estimates for work Focus might bid on. Doing so can bar Focus from competing.
+- Never use nonpublic procurement information, such as budgets, government cost estimates, source selection information, or other contractors' proposals or pricing.
+- When in doubt, ask leadership first.
+:::

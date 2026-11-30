@@ -1,10 +1,12 @@
 # AI Policy Addendum — [PROJECT / CLIENT NAME]
 
-_Project-specific companion to the [Focus AI Policy](./). Copy this template to create a new engagement's addendum._
+_Project-specific companion to the [Focus AI Policy](index.md). Copy this template to create a new engagement's addendum._
 
 This addendum is the project-specific companion to the Focus AI Policy. The company policy always applies; this document records how it is *tightened* or made concrete for an engagement.
 
-> **This addendum cannot loosen or override the company policy.**
+:::warning
+**This addendum cannot loosen or override the company policy.**
+:::
 
 | Field | Value |
 | --- | --- |

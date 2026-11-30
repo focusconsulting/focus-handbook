@@ -6,7 +6,9 @@ Some requests that reach a manager carry legal obligations for Focus the moment 
 
 In these moments the manager does not approve, deny, evaluate, or investigate the request. The manager recognizes it, responds supportively, routes it to People Operations within 24 hours, and documents it in writing. People Operations — **Meg Greenberg** — determines eligibility, obligations, and next steps, and involves legal counsel where needed.
 
-> **This is process guidance, not legal advice, and it does not create or change any Focus policy or benefit.** When in doubt about whether something qualifies, escalate it. Over-escalating a request is safe. Sitting on one is not.
+:::warning
+**This is process guidance, not legal advice, and it does not create or change any Focus policy or benefit.** When in doubt about whether something qualifies, escalate it. Over-escalating a request is safe. Sitting on one is not.
+:::
 
 Jump to [what counts](#requests-that-must-be-escalated), the [24-hour SLA](#the-sla-24-hours-to-meg-greenberg), the [manager process](#the-manager-process), [what not to do](#what-managers-must-not-do), or the [documentation templates](#documentation-templates).
 

@@ -34,7 +34,9 @@ Focus uses active coaching to address performance concerns early. The following 
 - **Repeated failure to follow team norms** after they've been communicated
 - **Being unreachable** during working hours without prior notification
 
-> **Performance Management Approach:** Focus's approach to performance management includes active onboarding, mentorship, and coaching before escalating to formal corrective action. Staff have up to 12 months to fully align with company values and expectations. However, serious or repeated issues may result in earlier intervention, up to and including contract termination.
+:::note[Performance Management Approach]
+Focus's approach to performance management includes active onboarding, mentorship, and coaching before escalating to formal corrective action. Staff have up to 12 months to fully align with company values and expectations. However, serious or repeated issues may result in earlier intervention, up to and including contract termination.
+:::
 
 ## Productivity Impact Protocol
 

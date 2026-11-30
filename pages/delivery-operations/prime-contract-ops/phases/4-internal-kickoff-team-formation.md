@@ -20,7 +20,7 @@ Before Focus sits down with the client, the team has to become a team. A new gro
 
 - **Run team formation deliberately.** Tuckman's stages are predictable; a team charter and working agreements are the standard forming-stage tools for getting through them faster.
 - **Decision rights before delivery pressure.** A DACI or RACI agreed in calm is worth far more than one improvised under a deadline.
-- **Say the thing you think you cannot say.** The internal kickoff is where the team practices the candor it will need under pressure, a core operating principle in _Scaling People_ ([Stripe Press](https://press.stripe.com/scaling-people)).
+- **Say the thing you think you cannot say.** The internal kickoff is where the team practices the candor it will need under pressure.
 
 ## Done when
 

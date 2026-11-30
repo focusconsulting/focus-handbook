@@ -23,7 +23,9 @@ Focus uses a hybrid matrix structure:
 | **Project Leads** | Own day-to-day delivery, team coordination, and client relationships on their project |
 | **Senior Mentors** | Provide career guidance, technical mentorship, and growth support |
 
-> **Why This Model:** As a consulting firm, our staff are primarily embedded on client projects. A traditional hierarchical management structure doesn't map well to this reality. The matrix model ensures you have both project-level support (your project lead) and career-level support (your practice lead and mentor).
+:::note[Why This Model]
+As a consulting firm, our staff are primarily embedded on client projects. A traditional hierarchical management structure doesn't map well to this reality. The matrix model ensures you have both project-level support (your project lead) and career-level support (your practice lead and mentor).
+:::
 
 ## Mentorship
 

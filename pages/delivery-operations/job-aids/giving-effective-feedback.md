@@ -6,8 +6,6 @@ Feedback gives people information they need to succeed: what is working, what ne
 
 Feedback flows in every direction: between teammates, from leads to team members, and from team members to leads and managers. You do not need a management title or reporting relationship to share an observation, explain its impact, or ask for a change in how you work together.
 
-This job aid applies principles from Claire Hughes Johnson's [*Scaling People*](https://press.stripe.com/purchase-scaling-people) and *Crucial Conversations* to Focus delivery situations. The examples and suggested cadence below are practical applications for our teams.
-
 ## Why Giving Feedback Is Part of Working Together
 
 Each of us sees effects of the work that others may miss: the downstream effect of a late handoff, the uncertainty created by a missing update, or the value of a well-timed escalation. Sharing those observations helps people connect their work to team outcomes, regardless of role or seniority.
@@ -21,35 +19,33 @@ Each of us sees effects of the work that others may miss: the downstream effect 
 
 This supports Focus's existing approach of [active coaching and clear expectations](../../performance.md). Everyone can give feedback; formal performance assessment and corrective action remain with the responsible managers and appropriate Focus leadership/People Operations. [Job Aid 01](coaching-performance-systemic-issues.md) helps managers and leads distinguish coaching, performance, and systemic concerns as they learn more.
 
-## Principles from Scaling People
+## Start With Curiosity
 
-Hughes Johnson emphasizes managerial self-awareness, curiosity when coaching, and the willingness to surface difficult topics. She describes feedback as a partnership in which the manager offers observations and explores what is happening, rather than assuming they already have the answer. See her [discussion of these principles](https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-scale-your-people-not-just-your-company).
-
-Although Hughes Johnson discusses these principles in a management context, the same curiosity and self-awareness are useful in peer feedback and feedback to a lead or manager. Apply that approach by:
+Good feedback takes self-awareness, curiosity, and a willingness to raise hard topics. Treat it as a partnership: bring what you saw and work out what is going on together, instead of assuming you already have the answer. That holds whether you're talking to someone on your team, a peer, or your own lead or manager. In practice:
 
 - **Checking your own contribution.** Was the shared agreement clear? Did your own actions or requests contribute to the problem? Are you reacting to a work-style preference or a meaningful delivery gap?
 - **Bringing an observation and a question.** Be specific about what you saw, then investigate the explanation together.
 - **Naming the concern respectfully.** If a recurring issue matters to the work or relationship, make it discussable. Avoid hints that require the other person to guess what you mean.
 
-## Prepare for a Crucial Conversation
+## Prepare for the Conversation
 
-**Start with Heart:** Identify the outcome you want for the person, the team, and your working relationship. Check whether frustration has shifted your goal toward winning an argument or proving someone wrong. Explain your constructive purpose when you open the conversation. [Crucial Learning: Start with Heart](https://cruciallearning.com/blog/crucial-conversations-skill-summary-start-with-heart/).
+**Know what you want.** Identify the outcome you want for the person, the team, and your working relationship. Check whether frustration has shifted your goal toward winning an argument or proving someone wrong. Explain your constructive purpose when you open the conversation.
 
-**Make It Safe:** Show respect for the person and concern for shared goals. If the conversation becomes defensive or shuts down, pause to understand what feels threatening and clarify your intent. Give them room to disagree and correct your interpretation while keeping the expectation clear. [Crucial Learning: Make It Safe](https://cruciallearning.com/blog/crucial-conversations-skill-summary-make-it-safe/).
+**Keep it safe to talk.** Show respect for the person and concern for shared goals. If the conversation becomes defensive or shuts down, pause to understand what feels threatening and clarify your intent. Give them room to disagree and correct your interpretation while keeping the expectation clear.
 
 For sensitive individual feedback, choose a private conversation with enough time to listen. Prepare one or two concrete examples and the impact you can substantiate. Distinguish what you observed directly from what someone else reported, and avoid presenting secondhand concerns as established facts.
 
-## Use STATE to Open the Dialogue
+## Open the Conversation
 
-The STATE framework helps you explain your perspective and invite the other person's. The last two skills describe how to speak throughout the conversation. [Crucial Learning's explanation of STATE](https://cruciallearning.com/blog/what-to-say-when-people-break-boundaries/).
+Five moves help you explain your view and hear theirs. The last two are about how you talk for the rest of the conversation, not just the opening.
 
-| Skill | How to apply it |
+| Move | How to do it |
 | --- | --- |
-| **Share your facts** | Describe a specific event or behavior that could be observed. Avoid labels such as “unreliable” or “not committed.” |
-| **Tell your story** | Explain the concern or interpretation the facts raise for you. Distinguish an actual impact from a risk you anticipate. |
-| **Ask for others' paths** | Invite their account of what happened. Listen before choosing a response. |
-| **Talk tentatively** | Treat your explanation of the cause as something to examine. You can be certain about an agreed expectation while remaining curious about why it was missed. |
-| **Encourage testing** | Explicitly welcome corrections, missing context, and a different interpretation. Change your view when the evidence warrants it. |
+| **Start with what happened** | Describe a specific event or behavior that could be observed. Avoid labels such as “unreliable” or “not committed.” |
+| **Say what it means to you** | Explain the concern or interpretation the facts raise for you. Distinguish an actual impact from a risk you anticipate. |
+| **Ask for their view** | Invite their account of what happened. Listen before choosing a response. |
+| **Hold your view loosely** | Treat your explanation of the cause as something to examine. You can be certain about an agreed expectation while remaining curious about why it was missed. |
+| **Invite correction** | Explicitly welcome corrections, missing context, and a different interpretation. Change your view when the evidence warrants it. |
 
 ### Example: Repeated Follow-Ups
 
@@ -85,7 +81,7 @@ For issues covered by Focus's [Conduct & Ethics](../../workplace.md) or [Inciden
 
 ## End with Action and Follow Through
 
-*Crucial Conversations* emphasizes turning dialogue into specific commitments: identify an owner, the action, a deadline, and a follow-up. A conversation can feel productive while leaving those decisions unresolved. [Al Switzler on moving to action](https://cruciallearning.com/blog/improve-results-by-moving-to-action/).
+A good conversation should end in specific commitments: an owner, the action, a deadline, and a follow-up. A conversation can feel productive and still leave those decisions open.
 
 Before closing, confirm:
 

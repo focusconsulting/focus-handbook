@@ -23,7 +23,7 @@ This is the first of three escalating notice points. It's followed by written no
 
 ## Principles we're applying
 
-- **Notify early** is the first of the two lifecycle principles. Say the thing as soon as it's true; the cost of early candor is low and the cost of silence compounds. This is the operating posture Claire Hughes Johnson calls building mutual awareness in _Scaling People_ ([Stripe Press](https://press.stripe.com/scaling-people)).
+- **Notify early** is the first of the two lifecycle principles. Say the thing as soon as it's true; the cost of early candor is low and the cost of silence compounds.
 - **Transition strategy belongs in capture.** Waiting until award to think about who moves and who backfills is the most common transition mistake in government contracting.
 
 ## Done when

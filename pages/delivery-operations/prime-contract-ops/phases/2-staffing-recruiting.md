@@ -21,7 +21,7 @@ Run this as a kickoff meeting, not a hallway decision. The practice lead(s) meet
 
 ## Principles we're applying
 
-- **Right people in the right seats** is the second lifecycle principle. Evaluate against the role's defined competencies, not against who happens to be available. This is the role-scorecard discipline from _Scaling People_ ([Stripe Press](https://press.stripe.com/scaling-people)): decide what "great" looks like for the seat first, then measure every candidate against it.
+- **Right people in the right seats** is the second lifecycle principle. Evaluate against the role's defined competencies, not against who happens to be available. Decide what "great" looks like for the seat first, then measure every candidate against it.
 - **Set people up to succeed before they start**, not after they're struggling.
 - **Protect Day-1 readiness.** The goal is to have key personnel in place and ready on the contract's first day, which is why clearances and backstops start now.
 
