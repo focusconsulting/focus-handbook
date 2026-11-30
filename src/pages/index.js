@@ -57,7 +57,7 @@ const roles = [
 const handbooks = [
   {title: 'Company handbook', text: 'Policies, benefits, and how we work. You are here.', to: '/pages/welcome', status: 'Live'},
   {title: 'Engineering handbook', text: 'Values, principles, and practices for Focus engineers.', href: ENGINEERING_HANDBOOK, status: 'Live'},
-  {title: 'Delivery practices', text: 'Operating procedures for delivery leads, CDOs, and contract leads.', to: '/pages/delivery-operations/', status: 'In progress'},
+  {title: 'Delivery practices', text: 'Operating procedures for delivery leads and contract leads.', to: '/pages/delivery-operations/', status: 'In progress'},
   {title: 'Design handbook', text: 'How Focus designers research, design, and work with product teams.', status: 'Coming soon'},
 ];
 
