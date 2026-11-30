@@ -10,6 +10,12 @@ This handbook provides an overview of Focus Consulting's policies, practices, pr
 This handbook is not a binding contract between the company and its staff. Focus retains the right to modify any provision at any time. Employees will be notified of significant changes.
 :::
 
+### Keeping it accurate
+
+If something in the handbook is wrong, out of date, or missing, email People Ops at [people@focusconsulting.io](mailto:people@focusconsulting.io). Tell us which page and what needs to change. The handbook maintainers update the page, and the change is usually live within a few minutes of approval.
+
+Each policy also has a source document owned by the person responsible for it. When a policy changes, that document is updated first and the handbook follows.
+
 ## Our Mission
 
 Build modern digital services that reduce friction, simplify complex policy, and can be sustained by the agency.
