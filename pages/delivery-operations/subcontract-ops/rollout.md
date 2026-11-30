@@ -89,4 +89,6 @@ A lead is ready to own an account when all of these are true:
 
 ---
 
-> **Questions about the rollout?** Contact the CDO. This plan is a working draft and will change as we learn from the first accounts.
+:::info
+**Questions about the rollout?** Contact the CDO. This plan is a working draft and will change as we learn from the first accounts.
+:::

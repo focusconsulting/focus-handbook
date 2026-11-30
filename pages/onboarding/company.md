@@ -8,32 +8,39 @@ Focus runs company onboarding sessions during the **second week of every month**
 
 | Session | Led by |
 | --- | --- |
-| Focus mission and values | CEO |
+| Focus mission, values, and how we work | CEO |
 | Intro to Engineering at Focus | CTO |
 | Intro to Delivery at Focus | CDO |
 | Intro to Design at Focus | Head of Design |
 | People Operations walkthrough | Business Operations Lead |
 
-Sessions are live so you can ask questions and get to know your cohort. If you can't attend one, ask your buddy for the recording.
+Attend live when you can, so you can ask questions and get to know your cohort. Sessions are recorded during your first month, so if you miss one, ask your buddy for the recording.
 
-You'll get calendar invites through the Focus onboarding calendar. If you start after the second week of the month, you'll join the next month's cohort, and your manager and buddy will cover the essentials until then.
+Your buddy adds you to the Focus onboarding calendar and the session invites. If you start after the second week of the month, you'll join the next month's cohort, and your buddy and manager will cover the essentials until then.
 
 ### The People Operations Session
 
 The People Operations session is a hands-on walkthrough of the administrative side of working at Focus:
 
 - **Rippling:** your profile, pay stubs, documents, and where to update personal information
-- **Timesheets:** how and when to record time, and how Focus timekeeping relates to any contract-specific timekeeping (see [Invoicing & Timekeeping](../invoicing.md))
+- **Timesheets:** how and when to record time, and how Focus timekeeping relates to any contract-specific timekeeping (see [Time tracking](../work-schedule.md#time-tracking--documentation))
 - **Benefits:** enrollment windows, what's covered, and who to ask (see [Benefits](../benefits.md))
 - **Time off:** how to request PTO and where to find the PTO calendar (see [Time Off & Leave](../time-off.md))
 - **Handbook acknowledgment** (see [Acknowledgment](../acknowledgment.md))
-- **JV and contract systems:** if you're working on the Nava–Focus JV or a subcontract with its own systems (such as Uninet), how those fit alongside Focus's own
+- **JV and contract systems:** if you're working on the Nava–Focus JV or a subcontract with its own systems (such as Unanet), how those fit alongside Focus's own
+
+## Before You Start
+
+Your [onboarding buddy](buddies.md) emails you about a week before your start date to introduce themselves. Three days before you start, they send your onboarding doc to your personal email. It has your first-day expectations, the introductory documents to read, and the tools and systems you'll need.
+
+Until you're on Focus Slack, reach your buddy by email.
 
 ## Your First Day
 
+- **Set up your Focus laptop first.** It should arrive before your start date. Once you're in Slack, send your buddy a direct message and you'll work through your onboarding together.
 - **1:1 with your manager.** Your manager meets with you on day one to walk through your role, your three-month plan, how you'll work together, and what your first week looks like.
-- **Meet your buddy.** Your [onboarding buddy](buddies.md) checks in that morning and schedules an informal coffee or lunch.
-- **Confirm access** to Focus Google Workspace, Slack, and Rippling. Flag anything that isn't working to your manager the same day.
+- **Meet your buddy.** Your buddy checks in that morning, has an informal coffee or lunch with you, and checks in again at the end of the day.
+- **Get access.** Your buddy adds you to your Slack channels, recurring meetings, and the onboarding calendar, and confirms you can get into Google Workspace, Slack, Rippling, and the other tools on your checklist. Flag anything that isn't working to your buddy the same day.
 - **Set up your Slack profile** with a photo, and set up your email signature.
 
 ## Your First Week
@@ -41,8 +48,9 @@ The People Operations session is a hands-on walkthrough of the administrative si
 - **Team lunch.** In your first week, your manager sets up a practice lunch or a contract team lunch so people can welcome you. Most teams are remote, so Focus sends DoorDash gift cards to cover it. Managers coordinate the gift cards with People Operations.
 - **Meet your project team** and set up recurring 1:1s with your manager and your project or tech lead.
 - **Learn how to log time** for your specific contract, and start recording time daily.
+- **Walk through Focus tools with your buddy:** Rippling, Slack channels, the Focus Wiki, Google Drive, and your practice's tools. Your buddy will also review the Focus website with you.
 - **Read the handbook,** starting with [Communication & Availability](../how-we-work.md), [Practices](../practices.md), and [Technology & Remote Work](../technology.md).
-- **Set up security basics:** 2-factor authentication on Google and Slack. Don't use a VPN for Focus or client work.
+- **Set up security basics with your buddy:** 2-factor authentication on Google and Slack. Don't use a VPN unless a client requires one.
 
 ## Finding Your People
 
@@ -70,7 +78,8 @@ Browse all public channels in Slack to find more, and ask your buddy which ones 
 | Your discipline, career growth, or craft | Your practice lead (see [Practices](../practices.md)) |
 | Your project, client, or contract | Your delivery or contract lead (see [Contract Onboarding](contract.md)) |
 | "Who do I ask about…?" | Your [onboarding buddy](buddies.md), or `#general` |
-| Tool access or equipment | Your manager, or `#general` |
+| Tool access | Your buddy, or `#general` |
+| Equipment | Your manager, or `#general` |
 
 ## Things That Help
 

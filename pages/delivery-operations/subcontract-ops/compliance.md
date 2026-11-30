@@ -51,4 +51,6 @@ Travel is **not authorized** on most Nava subcontract programs unless approved i
 
 ---
 
-> **Questions?** Contact your Delivery Lead or People Operations. See also the [On-Program Escalations](on-program-escalations.md) SOP.
+:::info
+**Questions?** Contact your Delivery Lead or People Operations. See also the [On-Program Escalations](on-program-escalations.md) SOP.
+:::

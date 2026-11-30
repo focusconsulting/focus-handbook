@@ -21,7 +21,9 @@ Most Focus contractor engagements are structured as 90-day contract-to-hire arra
 2. **Conversion decision:** At or before 90 days, Focus evaluates performance and fit. If both parties agree, you convert to a W2 full-time employee with a salaried compensation package and full benefits.
 3. **Benefits eligibility:** Upon conversion, benefits begin the 1st of the month following your W2 start date.
 
-> **Conversion Is Not Guaranteed:** The contract-to-hire period is a mutual evaluation. Conversion depends on performance, project needs, and mutual agreement. Focus will communicate clearly about conversion decisions before the end of the contract period.
+:::warning[Conversion Is Not Guaranteed]
+The contract-to-hire period is a mutual evaluation. Conversion depends on performance, project needs, and mutual agreement. Focus will communicate clearly about conversion decisions before the end of the contract period.
+:::
 
 ## Billing & Invoicing
 

@@ -2,7 +2,9 @@
 
 _State-specific employment policies for Focus employees working in Florida._
 
-> **Note:** Florida has fewer state-level employment mandates than many other states. Federal protections (FMLA, ADA, Title VII, FLSA) apply fully. Where Florida law does not address a topic, Focus follows federal requirements and company-wide policies.
+:::note
+Florida has fewer state-level employment mandates than many other states. Federal protections (FMLA, ADA, Title VII, FLSA) apply fully. Where Florida law does not address a topic, Focus follows federal requirements and company-wide policies.
+:::
 
 ## Sick Leave
 

@@ -2,7 +2,9 @@
 
 _State-specific employment policies for Focus employees working in California._
 
-> **Note:** California has some of the most extensive employment protections in the nation. Employees in certain cities (Berkeley, Emeryville, Long Beach, Los Angeles, Oakland, San Diego, San Francisco, Santa Monica, West Hollywood) may have additional local requirements.
+:::note
+California has some of the most extensive employment protections in the nation. Employees in certain cities (Berkeley, Emeryville, Long Beach, Los Angeles, Oakland, San Diego, San Francisco, Santa Monica, West Hollywood) may have additional local requirements.
+:::
 
 ## Paid Sick Leave
 

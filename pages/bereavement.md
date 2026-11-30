@@ -39,7 +39,9 @@ Five paid days off following a miscarriage, stillbirth, or other pregnancy loss.
 
 One paid day off for the loss of a pet. Focus recognizes that companion animals are deeply important members of many families.
 
-> **Flexibility for Unique Circumstances:** These categories are starting points. Loss doesn't always fit neatly into defined relationships. If someone important to you has died and you need time, please reach out to your manager or People Operations. We will do our best to accommodate your needs.
+:::note[Flexibility for Unique Circumstances]
+These categories are starting points. Loss doesn't always fit neatly into defined relationships. If someone important to you has died and you need time, please reach out to your manager or People Operations. We will do our best to accommodate your needs.
+:::
 
 ## Requesting Leave
 
@@ -56,7 +58,7 @@ If you need more time than the paid entitlement allows, the following options ar
 - **PTO:** You may supplement bereavement leave with available PTO
 - **Flexible scheduling:** Supervisors may accommodate reduced hours or adjusted schedules during recovery
 - **Unpaid leave:** Available on a case-by-case basis with manager and People Operations approval
-- **FMLA:** May apply in certain circumstances; speak with People Operations if you believe this may be relevant
+- **Family & medical leave:** [Focus's paid family and medical leave](time-off.md#paid-family--medical-leave) may apply in some circumstances; speak with People Operations if you think it's relevant
 
 ## Independent Contractors
 

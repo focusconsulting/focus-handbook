@@ -4,7 +4,7 @@ _The baseline compliance requirements for every Focus delivery engagement, whate
 
 This page applies to all Focus employees and contractors on any client program, whether Focus is a subcontractor, a prime, or a joint-venture partner. These requirements are conditions of the contracts that fund your work. Non-compliance creates legal and financial exposure for Focus and can result in removal from a program.
 
-Each engagement type adds its own rules on top of this baseline. See the [Subcontracts](subcontract-ops/), [Prime Contracts](prime-contract-ops/), and [Joint Ventures](joint-venture-ops/) sections for those specifics.
+Each engagement type adds its own rules on top of this baseline. See the [Subcontracts](subcontract-ops/index.md), [Prime Contracts](prime-contract-ops/index.md), and [Joint Ventures](joint-venture-ops/index.md) sections for those specifics.
 
 Topics are ordered by compliance risk, highest first.
 
@@ -27,7 +27,7 @@ Use of AI tools (large language models, code generation tools, AI-assisted draft
 
 ## VPN & Network Security
 
-- Use a **VPN** when accessing client or program systems remotely, per your program's requirements
+- Don't use a **VPN** unless the client requires one
 - Use a **secure, private internet connection** at all times when performing program work. Public Wi-Fi (coffee shops, airports, hotels) is not permitted
 - Use a **privacy screen** when working on confidential or government data in any shared or public space
 
@@ -86,4 +86,6 @@ Do not take compliance or contractual questions to a prime, client, or partner w
 
 ---
 
-> **Questions?** Contact your Delivery Lead or People Operations. If you are unsure whether something complies with your program's requirements, ask before you act.
+:::info
+**Questions?** Contact your Delivery Lead or People Operations. If you are unsure whether something complies with your program's requirements, ask before you act.
+:::

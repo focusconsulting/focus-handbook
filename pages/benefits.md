@@ -2,7 +2,9 @@
 
 _Health insurance, retirement, professional development, and other benefits available to full-time employees. Plan year: July 1, 2026 – June 30, 2027._
 
-> **Note:** This section provides a summary of Focus's benefits. Formal plan documents govern in cases of inconsistency between this summary and plan terms. Contact People Operations for detailed plan information.
+:::note
+This section provides a summary of Focus's benefits. Formal plan documents govern in cases of inconsistency between this summary and plan terms. Contact People Operations for detailed plan information.
+:::
 
 ## Eligibility
 
@@ -12,7 +14,9 @@ Full-time W2 employees become eligible for most benefits on the **first of the m
 
 Focus provides health insurance through **[CareFirst (BCBS) via DC Health Link](https://www.dchealthlink.com/)**.
 
-> **New for 2026–2027: Dependent Premium Contribution:** Focus now contributes 50% of spouse and dependent health insurance premiums . Previously, Focus covered employee premiums only. This is in addition to the existing 70% contribution toward employee premiums.
+:::info[New for 2026–2027: Dependent Premium Contribution]
+Focus now contributes 50% of spouse and dependent health insurance premiums . Previously, Focus covered employee premiums only. This is in addition to the existing 70% contribution toward employee premiums.
+:::
 
 | Contribution | Focus pays |
 | --- | --- |
@@ -56,7 +60,7 @@ Plan highlights:
 
 - $10 copay for eye exams; $10 copay for materials
 - $150 frame or contact lens allowance per year
-- 20% savings on additional prescription and non-prescription eyewear
+- 20% savings on unlimited additional prescription and non-prescription eyewear
 - ~15% average discount on laser vision correction
 
 ## Life & Disability Insurance
@@ -66,8 +70,8 @@ Focus provides the following coverage at **no cost to employees** through **Prin
 | Benefit | Coverage | Eligibility |
 | --- | --- | --- |
 | Life Insurance / AD&D | $200,000 benefit | 1st of month following 30 days of employment |
-| Short-Term Disability | 60% of pre-disability earnings, up to 13 weeks | 1st of month following 30 days of employment |
-| Long-Term Disability | 60% of pre-disability monthly earnings | 1st of month following 30 days of employment |
+| Short-Term Disability | 60% of pre-disability earnings, up to 13 weeks. If you recover and return within 30 days, a recurrence of the same condition doesn't start a new elimination period. | 1st of month following 30 days of employment |
+| Long-Term Disability | 60% of pre-disability monthly earnings. If you recover and return within 6 months, a recurrence of the same condition doesn't start a new elimination period. | 1st of month following 30 days of employment |
 
 If you are unable to work for more than 8 consecutive days, contact People Operations to initiate a Short-Term Disability claim.
 
@@ -112,5 +116,5 @@ For questions about your benefits, contact:
 
 | Contact | For |
 | --- | --- |
-| **Meg Greenberg**, People Operations [people@focusconsulting.io](mailto:people@focusconsulting.io) | All benefits enrollment, PTO, FSA/DCAP, 401k, PFML, upskilling |
-| **Steve Blair**, Lyceum Insurance Services [steve@lyceumins.com](mailto:steve@lyceumins.com) | Specific questions about medical, dental, vision, or disability coverage |
+| **Meg Greenberg**, Business Operations Lead, 484-678-0758, [people@focusconsulting.io](mailto:people@focusconsulting.io) | All benefits enrollment, PTO, FSA/DCAP, 401k, PFML, upskilling |
+| **Stephen Blair**, President, Lyceum Insurance Services, 202-236-5519, [steve@lyceumins.com](mailto:steve@lyceumins.com) | Specific questions about medical, dental, vision, or disability coverage |

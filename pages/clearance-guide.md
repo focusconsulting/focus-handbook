@@ -2,7 +2,9 @@
 
 _What clearances are, how the process works, and how to navigate it successfully._
 
-> **Draft (not final policy):** This page is under internal review and has not been approved for distribution. Do not share externally.
+:::caution[Draft (not final policy)]
+This page is under internal review and has not been approved for distribution. Do not share externally.
+:::
 
 ## Why This Matters at Focus
 
@@ -23,7 +25,9 @@ The sponsoring agency issues clearances, not Focus. We initiate the process, but
 
 State-level projects vary. Many states use our background check directly. Some (e.g. New Jersey) run their own. Minnesota and most others require minimal additional screening beyond what we conduct at hire.
 
-> **Clearances Are Agency-Specific:** Holding a public trust at CDC does not automatically transfer to a Department of State moderate risk clearance. If you move to a new project at a different agency, you may need to go through the process again.
+:::note[Clearances Are Agency-Specific]
+Holding a public trust at CDC does not automatically transfer to a Department of State moderate risk clearance. If you move to a new project at a different agency, you may need to go through the process again.
+:::
 
 ## The Clearance Process: What to Expect
 

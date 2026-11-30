@@ -35,14 +35,16 @@ Staff may use social media in their personal capacity, but must follow these gui
 - All confidentiality and proprietary information rules apply to social media activity
 - Be professional; remember that your online presence can reflect on Focus
 
-> **State Protections:** Some states (including Vermont and New Jersey) prohibit employers from requiring employees to disclose social media credentials or passwords. Focus does not request social media login information.
+:::note[State Protections]
+Some states (including Vermont and New Jersey) prohibit employers from requiring employees to disclose social media credentials or passwords. Focus does not request social media login information.
+:::
 
 ## Client Data Protection
 
 As a government technology consulting firm, Focus handles sensitive client and government data. All staff must:
 
 - Follow all client-specific data handling and security requirements
-- Use VPN when accessing client systems remotely, per Focus's VPN policy
+- Don't use a VPN unless a client requires one
 - Never store client data on personal devices or unauthorized cloud services
 - Report any suspected data breaches or security incidents immediately
 - Complete required security training and maintain any necessary clearances

@@ -32,7 +32,9 @@ Some things don't translate well over Slack or a video call, including trust-bui
 
 This policy applies to all employees and contractors traveling on behalf of Focus Consulting. Most work is conducted virtually. When in-person travel is necessary for client meetings, conferences, or team events, this policy governs how travel is planned, booked, and reimbursed.
 
-> **Pre-Approval Required:** All travel plans must be approved before booking. Any expense that falls outside the guidelines below requires prior written approval from Meg Greenberg, Business Operations. Unapproved expenses may not be reimbursed.
+:::warning[Pre-Approval Required]
+All travel plans must be approved before booking. Any expense that falls outside the guidelines below requires prior written approval from Meg Greenberg, Business Operations. Unapproved expenses may not be reimbursed.
+:::
 
 ## Flights
 
@@ -80,7 +82,9 @@ Current GSA per diem rates by city are available at [gsa.gov/travel/plan-book/pe
 3. **Documentation required** for: airfare, hotel stays, meals exceeding per diem, ground transportation, and any other significant expenses
 4. **Reimbursement** is processed with the next regular payroll cycle following submission
 
-> **14-Day Submission Window:** All receipts must be submitted within 14 days of travel. Late submissions may be denied or subject to additional review. If you anticipate difficulty meeting this deadline, contact Meg Greenberg in advance.
+:::note[14-Day Submission Window]
+All receipts must be submitted within 14 days of travel. Late submissions may be denied or subject to additional review. If you anticipate difficulty meeting this deadline, contact Meg Greenberg in advance.
+:::
 
 ### Required Documentation Summary
 

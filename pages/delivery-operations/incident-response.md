@@ -51,7 +51,7 @@ Write down what you know. Record facts and label anything uncertain as uncertain
 
 ### Incident Report Template
 
-Adapted from Google SRE's [example postmortem](https://sre.google/sre-book/example-postmortem/). Reports are **blameless**: describe systems and decisions, not individuals at fault. The goal is to fix causes, not assign blame.
+Reports are **blameless**: describe systems and decisions, not individuals at fault. The goal is to fix causes, not assign blame.
 
 ```
 Incident: <short descriptive title>
@@ -178,7 +178,7 @@ Supporting information
 - Base corrective actions on the root cause, and assign an owner and a due date to each
 - Record the resolution in the incident report and close it in the register
 - Hold a short post-incident review for every Sev-1 (and Sev-2 when useful): what happened, what we changed, what to watch for
-- Recurring incidents and their corrective actions feed into the [quarterly program review](subcontract-ops/#quarterly-program-review)
+- Recurring incidents and their corrective actions feed into the [quarterly program review](subcontract-ops/index.md#quarterly-program-review)
 
 ## Roles
 
@@ -196,4 +196,6 @@ Supporting information
 
 ---
 
-> **When in doubt, report it.** A report that turns out to be minor costs little. An unreported incident that surfaces later costs far more.
+:::warning
+**When in doubt, report it.** A report that turns out to be minor costs little. An unreported incident that surfaces later costs far more.
+:::

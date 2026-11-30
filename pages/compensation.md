@@ -8,46 +8,17 @@ All employees receive monthly compensation. The company deducts Social Security,
 
 Non-exempt employees who work beyond their regular schedule will receive overtime compensation per applicable state and federal laws.
 
-## Discretionary Bonus Policy
+## Bonuses
 
-Bonuses are discretionary and based on your measurable impact. Bonuses are not capped at a fixed percentage of base salary; they are determined by the impact of your contributions.
+Twice a year, employees who have been at Focus for three or more months and are meeting expectations for their core job responsibilities can be considered for a bonus. You email your manager a summary of your contributions in four categories: demonstrates significant impact, builds the Focus brand, wins new business, and helps Focus scale. Your manager sends a recommendation to the executive team for final approval.
 
-### Eligibility
-
-- W2 employees who have been at Focus for at least 4 months by December 31 of the performance year
-- Bonuses are discretionary and subject to yearly leadership review
-
-### Bonus Pool
-
-The bonus pool is determined annually based on company revenues and profitability. Payouts are made in January following the performance year.
-
-### Outcome Categories
-
-Bonuses are awarded based on demonstrated outcomes in the following areas:
-
-#### Business Development Contributions
-
-Direct contributions to winning new work, including market research, proposal writing, capture management, presentations, and client relationship building that leads to new contracts.
-
-#### Organic Growth Through Delivery Excellence
-
-When your delivery work leads to expanded scopes, follow-on contracts, or new opportunities with existing clients. This includes stakeholder recognition of your contributions and client satisfaction that leads to organic business growth.
-
-#### Contributions to Hiring and Recruiting
-
-Sourcing candidates, participating in interviews, supporting onboarding, and helping build the team. This goes beyond the referral bonus and recognizes sustained effort in growing Focus's talent base.
-
-### Company-Level Outcomes
-
-Leadership also evaluates contributions against three company-level outcomes:
-
-| Outcome | What It Means |
-| --- | --- |
-| **Builds Our Brand** | Stakeholders recognize and value your contributions. At the highest level, clients trust you and are likely to recommend Focus based on your work. |
-| **Wins New Business** | Your contributions to business development lead to competitive wins. At the highest level, work you contributed to is actually awarded. |
-| **Helps Us Scale** | You mentor, onboard, or manage colleagues in ways that reduce leadership overhead. At the highest level, your contributions create efficiency improvements across the organization. |
+See [Bonuses at Focus](bonus-guide.md) for how each category is scored and how your bonus is calculated.
 
 ## Raises
+
+:::info[Engineers]
+For engineers, level, salary, and annual raises follow [Levels & Salary](levels-and-salary.md), based on years of experience. Design and Product will move to that system too. The raise and promotion rules below apply until they do.
+:::
 
 Focus conducts annual compensation reviews throughout the year.
 
@@ -57,7 +28,9 @@ Focus conducts annual compensation reviews throughout the year.
 - **Raise eligibility** is reviewed for employees who have been at Focus for 18 or more months
 - **Adjustments** are contingent on role and labor category (LCAT) availability on your current contract, as well as your performance calibration against the career ladder
 
-> **Note on Contract-Based Roles:** Because Focus operates primarily through government contracts, compensation adjustments may depend on the availability of an appropriate labor category on your current contract or another project within the company. If a higher-level LCAT is not currently available, a raise or promotion may be deferred until one becomes available.
+:::note[Note on Contract-Based Roles]
+Because Focus operates primarily through government contracts, compensation adjustments may depend on the availability of an appropriate labor category on your current contract or another project within the company. If a higher-level LCAT is not currently available, a raise or promotion may be deferred until one becomes available.
+:::
 
 ## Promotions
 
@@ -89,10 +62,13 @@ Promotion decisions consider:
 
 Focus values employee referrals as a key hiring channel. The referral bonus is structured as follows:
 
-- **$1,500** awarded upon the referred candidate's successful hire and start date
-- **$1,500** additional bonus after the referred employee completes 6 months of employment
+- **$1,500** after the referred candidate is hired and completes 30 days of employment
+- **$1,500** more if the referred employee is still active after 6 months
+- Each payment goes out in the next regular payroll cycle after eligibility is confirmed
 
 Total potential referral bonus: **$3,000** per successful referral.
+
+You must be actively employed at Focus when each payment is made. Referrals of rehires, temporary employees, and current applicants aren't eligible.
 
 ## Business Expense Reimbursement
 

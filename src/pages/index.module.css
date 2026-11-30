@@ -1,0 +1,169 @@
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Hero */
+.hero {
+  padding: 5.5rem 0 4.5rem;
+  border-bottom: 1px solid var(--hb-hairline);
+}
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--focus-orange);
+  margin-bottom: 1.25rem;
+}
+.heroTitle {
+  font-size: clamp(2.4rem, 1.5rem + 3.6vw, 4rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  max-width: 17ch;
+  margin-bottom: 1.5rem;
+}
+.heroLede {
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: var(--hb-ink-2);
+  max-width: 40rem;
+  margin-bottom: 2.25rem;
+}
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.btnPrimary,
+.btnGhost {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.8rem 1.3rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none !important;
+  transition: background 0.15s, border-color 0.15s;
+}
+.btnPrimary {
+  background: var(--focus-orange);
+  color: #fff !important;
+}
+.btnPrimary:hover { background: var(--focus-orange-600); }
+[data-theme='dark'] .btnPrimary { color: #1a0d05 !important; }
+.btnGhost {
+  border: 1px solid var(--hb-hairline);
+  color: var(--hb-ink) !important;
+}
+.btnGhost:hover { border-color: var(--hb-ink-3); }
+
+/* Sections */
+.section { padding: 4rem 0; }
+.sectionWash {
+  background: var(--hb-wash);
+  border-top: 1px solid var(--hb-hairline);
+  border-bottom: 1px solid var(--hb-hairline);
+}
+.sectionTitle {
+  font-size: 1.75rem;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.75rem;
+}
+.sectionLede {
+  color: var(--hb-ink-3);
+  margin: -1rem 0 1.75rem;
+}
+
+.grid4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+@media (max-width: 996px) { .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .grid4 { grid-template-columns: 1fr; } }
+
+/* Cards */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.25rem 1.25rem 1.4rem;
+  background: var(--hb-card);
+  border: 1px solid var(--hb-hairline);
+  border-radius: 8px;
+  text-decoration: none !important;
+  transition: border-color 0.15s, transform 0.15s;
+}
+a.card:hover {
+  border-color: var(--focus-orange);
+  transform: translateY(-1px);
+}
+.cardTitle {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--hb-ink);
+}
+.cardText {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--hb-ink-3);
+}
+.cardMuted { border-style: dashed; }
+
+.status {
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--hb-ink-3);
+  border: 1px solid var(--hb-hairline);
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  margin-bottom: 0.35rem;
+}
+.statusLive {
+  color: var(--focus-orange);
+  border-color: color-mix(in srgb, var(--focus-orange) 40%, transparent);
+}
+
+/* Roles */
+.role {
+  border-top: 2px solid var(--hb-ink);
+  padding-top: 1rem;
+}
+.roleTitle {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.roleText {
+  font-size: 0.92rem;
+  color: var(--hb-ink-2);
+  margin-bottom: 0.9rem;
+}
+.roleLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.roleLinks li + li { margin-top: 0.35rem; }
+.roleLinks a { font-weight: 500; }
+.roleLinks a::after { content: ' →'; }
+
+/* Contact band */
+.contact {
+  padding: 3.5rem 0 4.5rem;
+}
+.contactTitle {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.contactText {
+  color: var(--hb-ink-2);
+  max-width: 38rem;
+  margin: 0;
+}

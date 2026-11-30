@@ -2,7 +2,9 @@
 
 _How Focus sets pay, level-by-level expectations for every practice, bonus pillars, and the Focus non-negotiables._
 
-> **Draft (Not Yet Final):** This page is an internal working draft. Salary figures are illustrative placeholders and will be updated before this content is finalized. Do not share outside Focus.
+:::caution[Draft (Not Yet Final)]
+This page is an internal working draft. Salary figures are illustrative placeholders and will be updated before this content is finalized. Do not share outside Focus.
+:::
 
 ## Comp Philosophy
 

@@ -4,7 +4,9 @@ When a team member is struggling, the first question should not be **“Is this 
 
 The first question is:
 
-> **What is preventing this person from consistently meeting the expectation?**
+:::note
+**What is preventing this person from consistently meeting the expectation?**
+:::
 
 A missed commitment, communication breakdown, quality concern, or lack of ownership can have very different root causes. Before escalating an issue, determine whether you are dealing with a **coaching issue, performance issue, or systemic issue**.
 
@@ -132,11 +134,15 @@ Consider transitioning into formal performance management when:
 
 At that point, the conversation changes from:
 
-> **Coaching:** “Let's work on helping you become more effective at this.”
+:::note[Coaching]
+“Let's work on helping you become more effective at this.”
+:::
 
 to:
 
-> **Performance:** “This is an expectation of your role, we've discussed the gap and provided support, and the required improvement has not occurred consistently.”
+:::note[Performance]
+“This is an expectation of your role, we've discussed the gap and provided support, and the required improvement has not occurred consistently.”
+:::
 
 People Managers should involve the appropriate Focus leadership/People Operations before beginning formal performance action.
 

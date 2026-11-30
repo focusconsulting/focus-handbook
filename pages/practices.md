@@ -16,7 +16,9 @@ Focus uses a hybrid matrix structure. Your **practice lead** is your direct care
 
 Practice check-ins happen on a less frequent cadence than project standups; they are dedicated time to discuss your career trajectory, professional development goals, and how you're growing within your discipline.
 
-> **Practice Communities:** Each practice runs a regular community of practice, a forum for sharing learnings, building standards, discussing craft, and connecting across projects. Look for your practice channel in Slack and watch for community of practice meeting invites.
+:::note[Practice Communities]
+Each practice runs a regular community of practice, a forum for sharing learnings, building standards, discussing craft, and connecting across projects. Look for your practice channel in Slack and watch for community of practice meeting invites.
+:::
  Engineering 
 ## Engineering Practice
 EngineeringBuilding modern, secure, accessible systems that government agencies can sustain and own.Practice LeadLowell WoodWhat We Do

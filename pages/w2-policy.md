@@ -2,7 +2,9 @@
 
 _Focus's approach to employment classification and what it means for you._
 
-> **Draft (not final policy):** This page is under internal review and has not been approved for distribution. Do not share externally.
+:::caution[Draft (not final policy)]
+This page is under internal review and has not been approved for distribution. Do not share externally.
+:::
 
 ## Our Classification Approach
 
