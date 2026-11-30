@@ -35,16 +35,13 @@ Current account assignments across the subcontract portfolio. The Focus PoC is t
 
 | Program | Program Contact | Contract Lead | Focus POC |
 | --- | --- | --- | --- |
-| NJ UI | Brandon Goad \| Mike Sampson | Eve Hinton & Eve Van Devender | Lowell Wood |
-| IL UI | *TBD* | Eve Hinton & Eve Van Devender | TBD: Lowell Wood |
-| DC HBX | *TBD* | Eve Hinton & Eve Van Devender | TBD: Lowell Wood |
-| MN Paid Leave | Sarah Frazier \| Nalleli Backfill | Eve Hinton & Eve Van Devender | Liz Pearce |
-| Mass PFML | Aisha Van Ter Sluis | Eve Hinton & Eve Van Devender | Liz Pearce |
-| Mass EEOC Family Portal | Stephanie Chin | Eve Hinton & Eve Van Devender | Liz Pearce |
-| CMS ECOS | Karen Waters | Michele Lanasa | Dana Lamb |
-| CMS OSRE | Gail Gilstrap | Michele Lanasa | Dana Lamb |
-| HHS Grants | Margaret Spring | Andrew Carter | Dana Lamb |
-| OPR | Ian Lowrie | Andrew Carter | Mike Liu |
+| NJ UI | Brandon Goad \| Mike Sampson | Eve Hinton & Eve Van Devender | Phedra Arthur |
+| MN Paid Leave | Sarah Frazier \| Nalleli Backfill | Eve Hinton & Eve Van Devender | Phedra Arthur |
+| Mass EEOC Family Portal | Stephanie Chin | Eve Hinton & Eve Van Devender | Phedra Arthur |
+| CMS ECOS | Karen Waters | Michele Lanasa | Phedra Arthur |
+| CMS OSRE | Gail Gilstrap | Michele Lanasa | Phedra Arthur |
+| HHS Grants | Margaret Spring | Andrew Carter | Phedra Arthur |
+| OPR | Ian Lowrie | Andrew Carter | Michael Kalish |
 
 ## Operating SOPs
 
