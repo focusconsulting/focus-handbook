@@ -36,7 +36,7 @@ const roles = [
     ],
   },
   {
-    title: 'Delivery leads & CDOs',
+    title: 'Delivery leads',
     text: 'How we run subcontracts, prime contracts, and joint ventures, from capture to closeout.',
     links: [
       {to: '/pages/delivery-operations/', label: 'Delivery practices'},
