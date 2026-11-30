@@ -7,7 +7,7 @@ const ENGINEERING_HANDBOOK = 'https://focusconsulting.github.io/core-eng-handboo
 // The pages people look up most. Keep descriptions to what's actually on the page.
 const lookups = [
   {to: '/pages/benefits', title: 'Benefits', text: 'Health, dental, vision, 401(k), FSA, and what Focus pays toward each.'},
-  {to: '/pages/time-off', title: 'Time off & leave', text: 'PTO, sick leave, holidays, FMLA, and state leave.'},
+  {to: '/pages/time-off', title: 'Time off & leave', text: 'PTO, sick leave, holidays, and paid family and medical leave.'},
   {to: '/pages/compensation', title: 'Pay & growth', text: 'Bonuses, raises, promotions, and how career moves happen.'},
   {to: '/pages/work-schedule#time-tracking--documentation', title: 'Timekeeping', text: 'Where and how to log your hours, billable and non-billable.'},
   {to: '/pages/travel', title: 'Travel & expenses', text: 'Getting trips approved, GSA per diem, and reimbursement.'},
