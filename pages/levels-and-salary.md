@@ -36,7 +36,7 @@ The early career adjustment does two things. New skills come faster early in you
 
 Most of our work is on Time & Materials contracts with capped labor categories, which limits how high salaries can go in government contracting. Because bonuses are a percentage of salary, there's still real upside in total compensation through bonuses.
 
-The full salary table is [at the end of this page](#salary-table).
+For the full salary schedule, ask People Ops.
 
 ## Advancement
 
@@ -53,45 +53,3 @@ If your current salary or level is already above what the schedule says for your
 ## Company-wide raises
 
 When Focus gives raises across the board, it does so by raising the salary for every year of experience. Your current salary goes up, and so does every future step.
-
-## Salary table
-
-The maximum total yearly bonus is 15% of salary, the current annual bonus cap.
-
-| Level | Years | Salary | Maximum total yearly bonus |
-| --- | --- | --- | --- |
-| Associate Software Engineer | 1 | $89,000 | $13,350 |
-| Software Engineer I | 2 | $101,933 | $15,290 |
-| | 3 | $113,800 | $17,070 |
-| | 4 | $124,600 | $18,690 |
-| Software Engineer II | 5 | $134,333 | $20,150 |
-| | 6 | $143,000 | $21,450 |
-| | 7 | $150,600 | $22,590 |
-| Senior Software Engineer | 8 | $157,133 | $23,570 |
-| | 9 | $162,600 | $24,390 |
-| | 10 | $167,000 | $25,050 |
-| | 11 | $170,333 | $25,550 |
-| Staff Software Engineer | 12 | $172,600 | $25,890 |
-| | 13 | $173,800 | $26,070 |
-| | 14 | $175,000 | $26,250 |
-| | 15 | $176,200 | $26,430 |
-| | 16 | $177,400 | $26,610 |
-| Senior Staff Software Engineer | 17 | $178,600 | $26,790 |
-| | 18 | $179,800 | $26,970 |
-| | 19 | $181,000 | $27,150 |
-| | 20 | $182,200 | $27,330 |
-| | 21 | $183,400 | $27,510 |
-| | 22 | $184,600 | $27,690 |
-| | 23 | $185,800 | $27,870 |
-| | 24 | $187,000 | $28,050 |
-| | 25 | $188,200 | $28,230 |
-| Principal Software Engineer | 26 | $189,400 | $28,410 |
-| | 27 | $190,600 | $28,590 |
-| | 28 | $191,800 | $28,770 |
-| | 29 | $193,000 | $28,950 |
-| | 30 | $194,200 | $29,130 |
-| | 31 | $195,400 | $29,310 |
-| | 32 | $196,600 | $29,490 |
-| | 33 | $197,800 | $29,670 |
-| | 34 | $199,000 | $29,850 |
-| | 35 | $200,200 | $30,030 |
