@@ -22,7 +22,7 @@ All written communications with primes related to a staffing transition — incl
 | --- | --- | --- | --- |
 | BD / Proposal | Person identified as proposed KP or lead on a new bid | Notify Nava contracts contact in writing; flag potential transition window | Focus Delivery Lead |
 | Award + Pre-Start | Contract awarded; start date TBD | Confirm transition timeline with Nava; begin ramp-down plan; identify backfill candidates | Focus Delivery Lead + Contracts |
-| 60 Days Pre-Transition | Confirmed start date on new contract | Formal notice to Nava per contractual requirement (NLT 10 days minimum; 30 days preferred); submit backfill resume and quals | Focus Delivery Lead + Contracts |
+| 60 Days Pre-Transition | Confirmed start date on new contract | Formal written notice to Nava, at least 30 days before the transition (Focus policy; longer where the contract requires it); submit backfill resume and quals | Focus Delivery Lead + Contracts |
 | Active Ramp-Down | Transition underway | Knowledge transfer plan in place; access and documentation handoff tracked; NLT update to Nava contracts weekly | Focus PM + Nava PM |
 | Transition Complete | Last day on program | Access revocation confirmed; separation checklist submitted within 3 business days | Focus Delivery Lead |
 
@@ -33,7 +33,7 @@ When a current Nava team member has been identified as a proposed KP or contract
 1. **At proposal submission.** If the person is named in the proposal as KP or lead, Nava should be informed that this is a possibility pending award.
 2. **At contract award.** The latest acceptable notification point. Focus should communicate expected transition timing as soon as a start date window is known.
 
-The contractual floor is NLT 10 calendar days advance notice. Focus should aim for 30 to 60 days wherever possible to allow Nava adequate ramp-down time.
+Focus gives at least 30 days' written notice before any transition, whether or not the subcontract requires it. Aim for 60 to 90 days wherever possible to allow Nava adequate ramp-down time. See [Internal Transfers](internal-transfers.md#lead-time-by-subcontract) for each subcontract's terms.
 
 ### What the Notification Should Include
 

@@ -19,7 +19,7 @@ Before anyone tells a person, a prime, or a program that a move is happening, th
 | 5 | Does the target role need a clearance? | If yes, we know the clearance type and how long it takes, and the start date allows for it. | Delivery lead for the target contract |
 | 6 | Can we bill for the person in the target role from their start date? | Yes. They fit the role's labor category, and nothing (clearance, onboarding, funding) delays billing. If there's a gap, leadership has agreed to absorb the cost. | Contracts and delivery lead |
 | 7 | Does the person fit the role? | The practice lead has confirmed the person can do the work the role needs. | Practice lead |
-| 8 | What notice does the current contract require? | We know the notice period in the subcontract (see the table below) and can meet it. | Contracts |
+| 8 | Can we give at least 30 days' notice? | Yes, or more where the contract requires it (see the table below). | Contracts |
 | 9 | What lead time has the program asked for? | We know what the program has asked for in good faith, beyond the contract, and plan to meet it where we can. | Delivery lead |
 | 10 | Is there a backfill plan? | We know whether Focus will backfill, who the candidates are, and how knowledge transfer will work. | Delivery lead and practice lead |
 
@@ -29,18 +29,20 @@ If the target role isn't confirmed, we can tell the prime that a move is being c
 
 ## Lead time by subcontract
 
-Contractual notice is what the subcontract requires. Program lead time is what the prime's program has asked for in good faith. Plan to the longer of the two.
+**Focus gives the prime at least 30 days' written notice before moving anyone off a subcontract.** This is Focus policy, and it applies on every subcontract. Where a subcontract or the prime's contract requires more, the longer period applies.
 
-As a default, plan for **60 to 90 days** of lead time on any Nava subcontract. Programs now go through more approvals before a staffing change than they used to, and some ask for more than one candidate or want to meet the backfill before approving. Needing a move sooner than that is usually a sign that we didn't forecast it early enough; raise the need through the staffing request form as soon as it's likely.
+Thirty days is the minimum, not the plan. As a default, plan for **60 to 90 days** of lead time on any Nava subcontract. Programs now go through more approvals before a staffing change than they used to, and some ask for more than one candidate or want to meet the backfill before approving. Needing a move sooner than that is usually a sign that we didn't forecast it early enough; raise the need through the staffing request form as soon as it's likely.
 
-| Program | Prime | Contractual notice | Program lead time | Notes |
-| --- | --- | --- | --- | --- |
-| NJ UI | Nava | 10 days minimum (confirm in subcontract) | 60–90 days | The client must also approve the change. |
-| MN Paid Leave | Nava | 10 days minimum (confirm in subcontract) | 60–90 days | The client must also approve the change. |
-| Mass EEOC Family Portal | Nava | 10 days minimum (confirm in subcontract) | 60–90 days | The program may ask for more than one backfill candidate and a meet-and-greet before approving. |
-| CMS ECOS | Nava | 10 days minimum (confirm in subcontract) | 60–90 days | The client must also approve the change. |
-| HHS Grants | Nava | 10 days minimum (confirm in subcontract) | 60–90 days | |
-| OPR | eSimplicity | Confirm in subcontract | Confirm with program | |
+| Program | Prime | Minimum notice | Program lead time | Replacement and approval | Notes |
+| --- | --- | --- | --- | --- | --- |
+| NJ UI | Nava | 30 days | 60–90 days | Propose a replacement within 14 days. Nava approves and may interview. | The client must also approve the change. |
+| MN Paid Leave | Nava | 30 days | 60–90 days | Propose a replacement within 10 business days. Nava approves and may interview. | The client must also approve the change. |
+| Mass EEOC Family Portal | Nava | 30 days | 60–90 days | Propose a replacement within 10 business days. Nava approves and may interview. | The program may ask for more than one backfill candidate and a meet-and-greet before approving. |
+| CMS ECOS | Nava | 30 days | 60–90 days | Propose a replacement within 14 days. Nava approves. Removing key personnel (Product Owner) needs Nava's written consent. | The client must also approve the change. |
+| HHS Grants | Nava | 30 days | 60–90 days | Propose a replacement within 10 business days. Nava approves and may interview. | Removing anyone named as key personnel also needs the Contracting Officer's written consent. |
+| OPR | eSimplicity | 30 days; 60 days for key personnel (Technical Lead) | Confirm with program | No staffing change of any kind without eSimplicity's written consent. Replacements are due within 30 business days. | Key personnel must be dedicated to the project. |
+
+On every subcontract, the prime can ask for any Focus employee to be removed immediately, and Focus must tell the prime in writing within 2 business days of any vacancy. If the person is named as key personnel on the prime's own contract with the government, ask the prime's contracts contact what notice that contract requires.
 
 The delivery lead for each account keeps its row current. If a program asks for a different lead time, update this table.
 
