@@ -1,7 +1,7 @@
 // @ts-check
 import {themes as prismThemes} from 'prism-react-renderer';
 
-const ENGINEERING_HANDBOOK = 'https://focusconsulting.github.io/core-eng-handbook/';
+const ACF_CORE_ENG_HANDBOOK = 'https://focusconsulting.github.io/core-eng-handbook/';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -94,7 +94,7 @@ const config = {
             label: 'Other handbooks',
             position: 'left',
             items: [
-              {label: 'Engineering handbook', href: ENGINEERING_HANDBOOK},
+              {label: 'ACF CORE engineering handbook', href: ACF_CORE_ENG_HANDBOOK},
               {label: 'All Focus handbooks', to: '/'},
             ],
           },
@@ -118,7 +118,7 @@ const config = {
             items: [
               {label: 'Company handbook', to: '/pages/welcome'},
               {label: 'Delivery practices', to: '/pages/delivery-operations/'},
-              {label: 'Engineering handbook', href: ENGINEERING_HANDBOOK},
+              {label: 'ACF CORE engineering handbook', href: ACF_CORE_ENG_HANDBOOK},
             ],
           },
           {
