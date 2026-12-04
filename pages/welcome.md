@@ -12,7 +12,7 @@ This handbook is not a binding contract between the company and its staff. Focus
 
 ### Keeping it accurate
 
-If something in the handbook is wrong, out of date, or missing, email People Ops at [people@focusconsulting.io](mailto:people@focusconsulting.io). Tell us which page and what needs to change. The handbook maintainers update the page, and the change is usually live within a few minutes of approval.
+If something in the handbook is wrong, out of date, or missing, email Phedra Arthur at [phedra.arthur@focusconsulting.io](mailto:phedra.arthur@focusconsulting.io). Tell us which page and what needs to change. The handbook maintainers update the page, and the change is usually live within a few minutes of approval.
 
 Each policy also has a source document owned by the person responsible for it. When a policy changes, that document is updated first and the handbook follows.
 

@@ -5,8 +5,8 @@ export default function FooterWrapper(props) {
   return (
     <>
       <p className="hb-report">
-        Something on this page wrong or out of date? Email People Ops at{' '}
-        <a href="mailto:people@focusconsulting.io">people@focusconsulting.io</a> with the page and what
+        Something on this page wrong or out of date? Email Phedra Arthur at{' '}
+        <a href="mailto:phedra.arthur@focusconsulting.io">phedra.arthur@focusconsulting.io</a> with the page and what
         needs to change.
       </p>
       <Footer {...props} />
