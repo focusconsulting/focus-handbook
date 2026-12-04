@@ -35,7 +35,7 @@ Thirty days is the minimum, not the plan. As a default, plan for **60 to 90 days
 
 | Program | Prime | Minimum notice | Program lead time | Replacement and approval | Notes |
 | --- | --- | --- | --- | --- | --- |
-| NJ UI | Nava | 30 days | 60–90 days | Propose a replacement within 14 days. Nava approves and may interview. | The client must also approve the change. |
+| NJ UI | Nava | 30 days | 60–90 days | Propose a replacement within 14 days. Nava approves and may interview. | The client must also approve the change.<br/><br/>**Getting someone on:** Nava's contract leads review the resume, then Nava asks the client to approve the backfill. After approval, Nava starts New Jersey's own background check, which is the slowest step.<br/><br/>**Fingerprints:** the person should go to an IdentoGO location for digital prints. Ink prints mailed in can take four weeks or more. Ask Nava's NJ contact for their written instructions.<br/><br/>**Offers and handover:** make new hires a conditional offer pending New Jersey's approval. We can't bill two people in one seat, so agree a ramp-down with Nava (for example 50/50, then 75/25). |
 | MN Paid Leave | Nava | 30 days | 60–90 days | Propose a replacement within 10 business days. Nava approves and may interview. | The client must also approve the change. |
 | Mass EEOC Family Portal | Nava | 30 days | 60–90 days | Propose a replacement within 10 business days. Nava approves and may interview. | The program may ask for more than one backfill candidate and a meet-and-greet before approving. |
 | CMS ECOS | Nava | 30 days | 60–90 days | Propose a replacement within 14 days. Nava approves. Removing key personnel (Product Owner) needs Nava's written consent. | The client must also approve the change. |
