@@ -82,7 +82,7 @@ export default function Home() {
             <h1 className={styles.heroTitle}>How we work, and what you can count on from Focus.</h1>
             <p className={styles.heroLede}>
               Benefits, time off, pay, and the everyday policies that keep our client work running.
-              If something here looks wrong or out of date, let People Ops know.
+              If something here looks wrong or out of date, email Phedra Arthur.
             </p>
             <div className={styles.heroActions}>
               <Link className={styles.btnPrimary} to="/pages/onboarding/">New here? Start with onboarding</Link>
@@ -148,8 +148,7 @@ export default function Home() {
           <div className={styles.container}>
             <h2 className={styles.contactTitle}>Can't find it?</h2>
             <p className={styles.contactText}>
-              Email People Ops at <a href="mailto:people@focusconsulting.io">people@focusconsulting.io</a> or
-              ask in Slack. If the answer should have been here, we'll add it.
+              Email Phedra Arthur at <a href="mailto:phedra.arthur@focusconsulting.io">phedra.arthur@focusconsulting.io</a>. If the answer should have been here, we'll add it.
             </p>
           </div>
         </section>

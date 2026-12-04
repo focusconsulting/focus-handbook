@@ -124,7 +124,7 @@ const config = {
           {
             title: 'Questions',
             items: [
-              {label: 'People Ops: people@focusconsulting.io', href: 'mailto:people@focusconsulting.io'},
+              {label: 'Handbook questions: phedra.arthur@focusconsulting.io', href: 'mailto:phedra.arthur@focusconsulting.io'},
             ],
           },
         ],

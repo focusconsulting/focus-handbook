@@ -129,6 +129,7 @@ const sidebars = {
       items: [
         doc('delivery-operations/subcontract-ops/compliance', 'Subcontract compliance'),
         doc('delivery-operations/subcontract-ops/on-program-escalations', 'On-program escalations'),
+        doc('delivery-operations/subcontract-ops/internal-transfers', 'Internal transfers'),
         doc('delivery-operations/subcontract-ops/staffing-transitions', 'Staffing transitions'),
         doc('delivery-operations/subcontract-ops/lcat-management', 'LCAT management'),
         doc('delivery-operations/subcontract-ops/compliance-investigations', 'Investigations & data calls'),
