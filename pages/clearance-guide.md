@@ -35,6 +35,14 @@ Holding a public trust at CDC does not automatically transfer to a Department of
 
 You will complete the appropriate SF form (SF-85, SF-85P, or SF-86) through an online system called e-QIP. Focus will initiate your access to e-QIP. This typically happens as soon as your offer letter is signed.
 
+#### Which phone numbers to list
+
+Give the number of the specific person or place the investigator needs to reach:
+
+- **For a person**, such as your manager, use that person's own phone number.
+- **For you**, use the number where you're easiest to reach.
+- **For Focus as a company**, use **202-417-7057**. It's Focus's Google Voice number, and calls to it ring several people at Focus.
+
 ### Step 2: Interim Determination
 
 Many agencies issue an interim clearance that allows you to begin work while the full investigation is pending. Not all agencies do this, and interim clearances can be denied even when the final clearance is eventually granted. Do not assume you will receive an interim.
